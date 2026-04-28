@@ -1,0 +1,3 @@
+date=2026-04-28 time=12:22:31 devname=FGT01 type=utm subtype=ips eventtype=signature level=critical srcip=203.0.113.77 dstip=172.16.5.20 dstport=443 action=blocked
+date=2026-04-28 time=12:22:31 devname=FGT01 type=utm subtype=ips msg="IPS signature matched: CVE-2023-34362 exploit attempt" signature="Exploit.HTTP.Command.Injection"
+date=2026-04-28 time=12:22:35 devname=FGT01 type=traffic action=deny srcip=203.0.113.77 dstip=172.16.5.20 service=HTTPS msg="blocked by IPS policy"

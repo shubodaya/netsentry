@@ -1,0 +1,5 @@
+Apr 28 10:12:44 dhcpd: DHCPDISCOVER from 70:85:c2:11:22:33 via vlan20
+Apr 28 10:12:44 dhcpd: DHCP pool exhausted for scope 10.30.20.0/24 - no free leases available
+Apr 28 10:12:45 dhcpd: DHCPDISCOVER from 70:85:c2:44:55:66 via vlan20
+Apr 28 10:12:45 dhcpd: DHCPNAK on 10.30.20.244 to 70:85:c2:44:55:66 lease unavailable
+Apr 28 10:13:02 dhcpd: scope 10.30.20.0 lease utilization 100 percent

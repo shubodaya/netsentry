@@ -1,0 +1,4 @@
+2026-04-28 10:01:15 dnsmasq[1204]: query[A] intranet.corp from 10.20.4.55
+2026-04-28 10:01:20 dnsmasq[1204]: reply error is SERVFAIL from upstream resolver 10.20.0.10
+2026-04-28 10:01:21 dnsmasq[1204]: query timed out forwarding intranet.corp to 10.20.0.10 port 53
+2026-04-28 10:01:26 client 10.20.4.55: temporary failure in name resolution for intranet.corp

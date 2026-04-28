@@ -1,0 +1,3 @@
+date=2026-04-28 time=09:45:11 devname=FGT01 type=vpn subtype=sslvpn user=j.smith remip=198.51.100.44 action=failed msg="SSL VPN login failed"
+date=2026-04-28 time=09:45:12 devname=FGT01 type=event subtype=auth user=j.smith status=failed reason="invalid credentials" authserver=RADIUS-01
+date=2026-04-28 time=09:45:18 devname=FGT01 type=event subtype=auth user=j.smith status=failed reason="MFA challenge rejected"

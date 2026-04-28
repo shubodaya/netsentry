@@ -1,0 +1,3 @@
+date=2026-04-28 time=11:20:10 devname=FGT01 devid=FG100FTK type=traffic subtype=forward action=deny policyid=0 srcip=10.10.40.25 dstip=172.16.5.20 srcport=53312 dstport=443 proto=6 service=HTTPS msg="Denied by forward policy check"
+date=2026-04-28 time=11:20:11 devname=FGT01 type=traffic subtype=forward action=deny srcip=10.10.40.25 dstip=172.16.5.20 srcport=53314 dstport=443 proto=6 policyid=0 sentbyte=0 rcvdbyte=0
+date=2026-04-28 time=11:20:15 devname=FGT01 type=utm eventtype=app-ctrl action=blocked srcip=10.10.40.25 dstip=172.16.5.20 app=HTTPS reason="no matching firewall policy"

@@ -1,0 +1,3 @@
+date=2026-04-28 time=11:58:04 devname=FGT01 type=event subtype=system level=critical msg="Primary WAN link down" interface=wan1 gateway=198.51.100.1
+date=2026-04-28 time=11:58:07 devname=FGT01 type=event subtype=sdwan level=warning msg="WAN failover triggered" old_member=wan1 new_member=wan2
+date=2026-04-28 time=11:58:12 devname=FGT01 type=traffic action=accept srcip=10.10.40.25 dstip=8.8.8.8 msg="traffic routed via secondary wan"

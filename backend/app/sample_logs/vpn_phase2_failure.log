@@ -1,0 +1,4 @@
+2026-04-28 09:31:02 ASA-01 %ASA-4-713903: IPsec Phase 2 negotiation failed with peer 203.0.113.10
+2026-04-28 09:31:02 ASA-01 %ASA-4-713902: Quick Mode failed: proxy ID mismatch local=10.10.0.0/16 remote=172.16.20.0/24
+2026-04-28 09:31:05 ASA-01 crypto: no matching IPsec SA, traffic selector mismatch for 10.10.40.25 -> 172.16.20.10
+2026-04-28 09:31:08 ASA-01 crypto: transform set accepted but policy mismatch prevented tunnel install

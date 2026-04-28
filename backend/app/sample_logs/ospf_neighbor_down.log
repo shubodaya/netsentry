@@ -1,0 +1,4 @@
+2026-04-28 11:03:31 R1 %OSPF-5-ADJCHG: Process 1, Nbr 10.0.0.2 on GigabitEthernet0/1 from FULL to DOWN, Neighbor Down: Dead timer expired
+2026-04-28 11:03:33 R1 ospf[1221]: missed hello packets from 10.0.0.2 area 0.0.0.0
+2026-04-28 11:03:36 R1 interface GigabitEthernet0/1 input errors increasing; possible MTU mismatch or packet loss
+2026-04-28 11:04:01 R1 route 172.16.40.0/24 removed from OSPF routing table

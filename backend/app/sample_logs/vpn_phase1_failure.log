@@ -1,0 +1,4 @@
+04/28/2026 09:14:22 id=firewall sn=SonicWall tz=UTC fw=NSA-4700 pri=5 msg="IKE Initiator: Start Main Mode negotiation" src=198.51.100.2 dst=203.0.113.10 proto=udp/500
+04/28/2026 09:14:27 id=firewall sn=SonicWall pri=3 msg="IKE Initiator: Phase 1 negotiation failed" peer=203.0.113.10 local=198.51.100.2 error="No proposal chosen"
+04/28/2026 09:14:27 id=firewall sn=SonicWall pri=3 msg="IKE main mode failed; pre-shared key or IKE proposal mismatch suspected" ike_policy="HQ-to-Branch" nat-t=enabled udp/4500
+04/28/2026 09:14:32 id=firewall sn=SonicWall pri=4 msg="VPN tunnel HQ-to-Branch is down" peer=203.0.113.10
